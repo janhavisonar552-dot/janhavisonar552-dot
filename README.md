@@ -131,6 +131,21 @@ A restaurant website concept showcasing Italian cuisine through an attractive di
 
 🔗 **[Live Demo](https://janhavisonar552-dot.github.io/BELLA-VISTA/)** · **[Source Code](https://github.com/janhavisonar552-dot/BELLA-VISTA)**
 
+### 6. 🧠 NEXORA – Web Application
+
+A modern web application designed with an interactive user experience and responsive interface.
+
+**Highlights**
+- Modern and responsive user interface.
+- Interactive web application experience.
+- Component-based frontend development.
+- User-focused design.
+- Web application deployment.
+
+**Technologies:** React.js, JavaScript, Vite, CSS.
+
+🔗 **[Live Demo](https://janhavisonar552-dot.github.io/NEXORA/)** · **[Source Code](https://github.com/janhavisonar552-dot/NEXORA)**
+
 ---
 
 ## 🧠 Core Computer Science
