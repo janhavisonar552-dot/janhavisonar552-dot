@@ -169,11 +169,22 @@ Technologies: HTML5, CSS3, JavaScript.
 
 ## 📊 GitHub Statistics
 
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=janhavisonar552-dot&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=janhavisonar552-dot&theme=tokyonight&hide_border=true" width="70%"/>
+</p>
 
 ## 💻 Coding Profile
 
----
+<p align="center">
+  <a href="https://github.com/janhavisonar552-dot">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=janhavisonar552-dot&theme=tokyonight" width="100%"/>
+  </a>
+</p>
 
 ## 🎯 Currently Learning
 
