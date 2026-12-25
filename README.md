@@ -340,8 +340,8 @@ My current learning priorities:
 <img src="https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&logo=github">
 </a>
 
-<a href="https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/">
-<img src="janhavisonar@552gmail.com">
+<a href="janhavisonar552@gmail.com">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin">
 </a>
 
 <br><br>
