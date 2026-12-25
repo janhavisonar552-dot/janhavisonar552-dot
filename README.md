@@ -88,11 +88,11 @@ A collection of projects I've developed while exploring frontend development, fu
 
 \<div align="center">
 
-&#x20; \<a href="https://github.com/janhavisonar552-dot">
+&#x20; \<a href="YOUR_PORTFOLIO_GITHUB_LINK">
 &#x20;   \<img src="[https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore GitHub Project">
 &#x20; \</a>
 &#x20; \&nbsp;
-&#x20; \<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/">
+&#x20; \<a href="YOUR_PORTFOLIO_LIVE_LINK">
 &#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="View Live Project">
 &#x20; \</a>
 
@@ -225,9 +225,7 @@ A movie and TV-series discovery platform designed to provide an engaging enterta
 
 \<div align="center">
 
-&#x20; \<a href="[https://janhavisonar552-dot.github.io/MAUSAM/](https://janhavisonar552-dot.github.io/MAUSAM/)">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">
-&#x20; \</a>
+&#x20; \<a href="[https://janhavisonar552-dot.github.io/MAUSAM/](https://janhavisonar552-dot.github.io/MAUSAM/)">     \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">   \</a>
 
 \</div>
 
@@ -298,6 +296,8 @@ A modern web project designed around a clean shopping experience and an organize
 **Architecture:** Frontend Interface → Product Presentation → User Interaction.
 
 ---
+
+
 
 
 
