@@ -341,7 +341,7 @@ My current learning priorities:
 </a>
 
 <a href="https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin">
+<img src="janhavisonar@552gmail.com">
 </a>
 
 <br><br>
