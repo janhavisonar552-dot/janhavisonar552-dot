@@ -89,7 +89,7 @@ A collection of projects I've developed while exploring frontend development, fu
 <div align="center">
 
   <a href="YOUR_PORTFOLIO_GITHUB_LINK">
-    <img src="[https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://github.com/janhavisonar552-dot)" alt="Explore GitHub Project">
+    <img src="(https://github.com/janhavisonar552-dot)=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Project">
   </a>
   &nbsp;
   <a href="YOUR_PORTFOLIO_LIVE_LINK">
