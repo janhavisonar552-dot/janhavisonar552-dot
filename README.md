@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://i.pinimg.com/originals/cc/95/db/cc95db51995bf889d8f2217955c2ec1e.gif" width="100%" />
+</p>
+
 # Hi, I'm Janhavi Sonar 👋
 
 **Frontend Developer | MERN Stack Developer | Computer Science Engineering Student**
