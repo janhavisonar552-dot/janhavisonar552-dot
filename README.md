@@ -1,10 +1,8 @@
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/janhavisonar552-dot/janhavisonar552-dot/main/assets/profile-banner.gif"
-    width="100%"
-    alt="Janhavi's Coding Banner"
-  >
+  <img src="./profile-banner.gif" width="100%" alt="Janhavi's Coding Banner">
 </div>
+
+<br>
 
 <br>
 
