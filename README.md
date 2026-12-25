@@ -86,42 +86,54 @@ A collection of projects I've developed while exploring frontend development, fu
 
 ## 1. 🌐 Personal Developer Portfolio
 
-\
+<div align="center">
 
+<a href="https://github.com/janhavisonar552-dot">
+<img src="https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Project">
+</a>
+<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+</a>
 
-A personal developer portfolio designed to showcase my technical skills, projects, achievements and journey as a Computer Science Engineering student.
+</div>
+
+A personal developer portfolio showcasing my technical skills, projects, development journey and live applications.
 
 **Key Features**
-
-- Personal introduction and developer profile.
-- Dedicated project showcase.
-- Technical skills presentation.
-- Responsive design across devices.
-- Interactive sections and smooth navigation.
+- Personal developer profile and introduction.
+- Project showcase with live demonstrations.
+- Responsive user interface.
+- Interactive sections and animations.
+- Technology and skills presentation.
 - Contact and social media integration.
 
-**Technologies:** HTML5, CSS3, JavaScript (update according to your implementation).
+**Technologies:** Next.js, React.js, TypeScript, Tailwind CSS.
 
-**Architecture:** User Interface → Frontend Components → Interactive Sections.
+**Architecture:** Next.js → React Components → Interactive UI → Responsive Layout.
 
 ---
 
 ## 2. 🎬 Movie Mind
 
+<div align="center">
 
+<a href="https://movie-mind-lovat.vercel.app/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Project">
+</a>
 
-A movie-focused web experience designed to make discovering and exploring entertainment more engaging through an interactive interface.
+</div>
+
+A movie discovery platform designed to create an engaging entertainment experience through interactive movie exploration and a modern interface.
 
 **Key Features**
-
 - Movie discovery and browsing.
-- Organized movie presentation.
+- Movie information presentation.
 - Interactive user interface.
-- Movie information display.
+- Organized entertainment content.
 - Responsive layouts.
 - User-friendly navigation.
 
-**Technologies:** HTML5, CSS3, JavaScript&#x20;
+**Technologies:** HTML5, CSS3, JavaScript (adjust according to the actual implementation).
 
 **Architecture:** Frontend Interface → Movie Data → Dynamic Content Rendering.
 
@@ -129,20 +141,25 @@ A movie-focused web experience designed to make discovering and exploring entert
 
 ## 3. 🚀 Startup Finder
 
+<div align="center">
 
+<a href="YOUR_STARTUP_FINDER_LIVE_LINK">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+</a>
 
-A startup discovery application designed to help users explore startup-related information through an organized interface.
+</div>
+
+A startup discovery application designed to simplify the process of exploring startup-related information through an organized platform.
 
 **Key Features**
-
 - Startup discovery and exploration.
 - Startup information presentation.
 - Search-oriented interface.
 - Structured information display.
 - User-friendly navigation.
-- Simplified information access.
+- Automated information processing.
 
-**Technologies:** Python, HTML, CSS, JavaScript&#x20;
+**Technologies:** Python, HTML, CSS, JavaScript (verify against the implementation).
 
 **Architecture:** User Interface → Python Application → Data Processing → Startup Information.
 
@@ -150,12 +167,17 @@ A startup discovery application designed to help users explore startup-related i
 
 ## 4. 💻 NEXORA
 
+<div align="center">
 
+<a href="https://janhavisonar552-dot.github.io/NEXORA/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+</a>
+
+</div>
 
 A modern React-based web application focused on creating an interactive digital experience with reusable components and responsive layouts.
 
 **Key Features**
-
 - Component-based architecture.
 - Responsive user interface.
 - Interactive sections.
@@ -165,18 +187,23 @@ A modern React-based web application focused on creating an interactive digital 
 
 **Technologies:** React.js, JavaScript, Vite, CSS.
 
-**Architecture:** React Components → Application State → UI Rendering.
+**Architecture:** React Components → Application Logic → UI Rendering.
 
 ---
 
 ## 5. 🎥 CineVault
 
+<div align="center">
 
+<a href="https://cinevault-21c15.web.app/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=firebase&logoColor=white" alt="View Live Project">
+</a>
+
+</div>
 
 A movie and TV-series discovery platform designed to provide an engaging entertainment browsing experience.
 
 **Key Features**
-
 - Movie and TV-series discovery.
 - Firebase authentication.
 - Interactive movie interface.
@@ -192,12 +219,17 @@ A movie and TV-series discovery platform designed to provide an engaging enterta
 
 ## 6. 🌦️ MAUSAM
 
+<div align="center">
 
+<a href="https://janhavisonar552-dot.github.io/MAUSAM/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+</a>
+
+</div>
 
 A weather-focused web application designed to present weather information through a clean and accessible interface.
 
 **Key Features**
-
 - Weather information display.
 - Simple and intuitive interface.
 - Organized weather presentation.
@@ -212,12 +244,17 @@ A weather-focused web application designed to present weather information throug
 
 ## 7. 💼 InternshipOS
 
+<div align="center">
 
+<a href="https://janhavisonar552-dot.github.io/InternshipOS/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+</a>
+
+</div>
 
 A student-focused productivity platform designed to organize internship preparation, technical learning and career development activities.
 
 **Key Features**
-
 - Internship application tracking.
 - DSA progress tracking.
 - Project organization.
@@ -233,12 +270,17 @@ A student-focused productivity platform designed to organize internship preparat
 
 ## 8. 🛍️ Fresh Folds
 
+<div align="center">
 
+<a href="https://janhavisonar552-dot.github.io/Fresh-Folds/">
+<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+</a>
+
+</div>
 
 A modern web project designed around a clean shopping experience and an organized product-focused interface.
 
 **Key Features**
-
 - Product-focused presentation.
 - Clean and modern interface.
 - Organized content sections.
@@ -251,7 +293,6 @@ A modern web project designed around a clean shopping experience and an organize
 **Architecture:** Frontend Interface → Product Presentation → User Interaction.
 
 ---
-
 ## What I'm Exploring Next
 
 My current learning priorities:
