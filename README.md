@@ -78,146 +78,227 @@ I believe the best way to learn development is to build something, make mistakes
 
 ---
 
-## Things I've Built
+## 🚀 Things I've Built
 
-Here are some of the projects I've worked on. Each one has helped me understand a different part of development.
-
-### 🎬 01 — CineVault
-
-**A place to explore movies and TV shows.**
-
-Built an interactive movie discovery experience with authentication and movie information.
-
-- React-based interface.
-- Firebase authentication.
-- Movie and TV-series discovery.
-- Responsive layout.
-
-**Built with:** React · JavaScript · Firebase · CSS
-
-<div align="center">
-<a href="https://cinevault-21c15.web.app/">
-<img src="https://img.shields.io/badge/OPEN%20PROJECT-67AFC5?style=for-the-badge&logo=firebase&logoColor=white">
-</a>
-<a href="https://github.com/janhavisonar552-dot/CineVault">
-<img src="https://img.shields.io/badge/VIEW%20CODE-333333?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</div>
+A collection of projects I've developed while exploring frontend development, full-stack applications, creative interfaces and practical problem-solving.
 
 ---
 
-### 🌦️ 02 — MAUSAM
+## 1. 🌐 Personal Developer Portfolio
 
-**Weather information, presented simply.**
+\<div align="center">
 
-A weather-focused web application created to make weather information accessible through a clean interface.
+&#x20; \<a href="YOUR_PORTFOLIO_GITHUB_LINK">     \<img src="[https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore GitHub Project">   \</a>
 
-- Weather information display.
-- Simple user experience.
-- Responsive frontend.
+&#x20; \<a href="YOUR_PORTFOLIO_LIVE_LINK">     \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="View Live Project">   \</a>
 
-**Built with:** HTML · CSS · JavaScript
+\</div>
 
-<div align="center">
-<a href="https://janhavisonar552-dot.github.io/MAUSAM/">
-<img src="https://img.shields.io/badge/OPEN%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="https://github.com/janhavisonar552-dot/MAUSAM">
-<img src="https://img.shields.io/badge/VIEW%20CODE-333333?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</div>
+A personal developer portfolio designed to showcase my technical skills, projects, achievements and journey as a Computer Science Engineering student.
 
----
+**Key Features**
 
-### 💼 03 — InternshipOS
+- Personal introduction and developer profile.
+- Dedicated project showcase.
+- Technical skills presentation.
+- Responsive design across devices.
+- Interactive sections and smooth navigation.
+- Contact and social media integration.
 
-**One dashboard for a student's career preparation.**
+**Technologies:** HTML5, CSS3, JavaScript, React (update according to your implementation).
 
-A student-focused platform to organize projects, internship applications and technical preparation.
-
-- DSA progress tracking.
-- Project and internship tracking.
-- Resume and interview preparation.
-- Study planning.
-
-**Built with:** HTML · CSS · JavaScript
-
-<div align="center">
-<a href="https://janhavisonar552-dot.github.io/InternshipOS/">
-<img src="https://img.shields.io/badge/OPEN%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="https://github.com/janhavisonar552-dot/InternshipOS">
-<img src="https://img.shields.io/badge/VIEW%20CODE-333333?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</div>
+**Architecture:** User Interface → Frontend Components → Interactive Sections.
 
 ---
 
-### 👟 04 — Thala-7
+## 2. 🎬 Movie Mind
 
-**A sneaker shopping interface.**
+\<div align="center">
 
-A frontend e-commerce concept showcasing sneakers with a product-focused layout.
+&#x20; \<a href="YOUR_MOVIE_MIND_LIVE_LINK">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="View Live Project">
+&#x20; \</a>
 
-- Product showcase.
-- Modern shopping interface.
-- Responsive design.
+\</div>
 
-**Built with:** HTML · CSS · JavaScript
+A movie-focused web experience designed to make discovering and exploring entertainment more engaging through an interactive interface.
 
-<div align="center">
-<a href="https://janhavisonar552-dot.github.io/Thala-7/">
-<img src="https://img.shields.io/badge/EXPLORE%20WEBSITE-67AFC5?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</div>
+**Key Features**
 
----
+- Movie discovery and browsing.
+- Organized movie presentation.
+- Interactive user interface.
+- Movie information display.
+- Responsive layouts.
+- User-friendly navigation.
 
-### 🍝 05 — BELLA-VISTA
+**Technologies:** HTML5, CSS3, JavaScript (update according to your implementation).
 
-**An Italian restaurant website concept.**
-
-A restaurant-themed website focused on presenting food and creating an attractive online experience.
-
-- Restaurant landing page.
-- Menu presentation.
-- Responsive interface.
-
-**Built with:** HTML · CSS · JavaScript
-
-<div align="center">
-<a href="https://janhavisonar552-dot.github.io/BELLA-VISTA/">
-<img src="https://img.shields.io/badge/OPEN%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="https://github.com/janhavisonar552-dot/BELLA-VISTA">
-<img src="https://img.shields.io/badge/VIEW%20CODE-333333?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</div>
+**Architecture:** Frontend Interface → Movie Data → Dynamic Content Rendering.
 
 ---
 
-### 🧠 06 — NEXORA
+## 3. 🚀 Startup Finder
 
-**Exploring modern web application development.**
+\<div align="center">
 
-A React-based web application focused on an interactive and responsive user experience.
+&#x20; \<a href="YOUR_STARTUP_FINDER_LIVE_LINK">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">
+&#x20; \</a>
+
+\</div>
+
+A startup discovery platform designed to help users explore startup-related information through an organized and accessible interface.
+
+**Key Features**
+
+- Startup discovery and exploration.
+- Organized startup information.
+- Search-oriented interface.
+- Structured data presentation.
+- User-friendly navigation.
+- Simplified information access.
+
+**Technologies:** Python, HTML, CSS, JavaScript (verify against your implementation).
+
+**Architecture:** User Interface → Python Application → Data Processing → Startup Information.
+
+---
+
+## 4. 💻 NEXORA
+
+\<div align="center">
+
+&#x20; \<a href="[https://janhavisonar552-dot.github.io/NEXORA/](https://janhavisonar552-dot.github.io/NEXORA/)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">
+&#x20; \</a>
+
+\</div>
+
+A modern React-based web application focused on creating an interactive digital experience with reusable components and responsive layouts.
+
+**Key Features**
 
 - Component-based architecture.
-- Responsive interface.
-- Modern frontend development.
+- Responsive user interface.
+- Interactive sections.
+- Reusable React components.
+- Modern frontend structure.
+- Smooth user experience.
 
-**Built with:** React · JavaScript · Vite · CSS
+**Technologies:** React.js, JavaScript, Vite, CSS.
 
-<div align="center">
-<a href="https://janhavisonar552-dot.github.io/NEXORA/">
-<img src="https://img.shields.io/badge/OPEN%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="https://github.com/janhavisonar552-dot/NEXORA">
-<img src="https://img.shields.io/badge/VIEW%20CODE-333333?style=for-the-badge&logo=github&logoColor=white">
-</a>
-</div>
+**Architecture:** React Components → Application State → UI Rendering.
 
 ---
+
+## 5. 🎥 CineVault
+
+\<div align="center">
+
+&#x20; \<a href="[https://cinevault-21c15.web.app/](https://cinevault-21c15.web.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=firebase&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=firebase\&logoColor=white)" alt="View Live Project">
+&#x20; \</a>
+
+\</div>
+
+A movie and TV-series discovery platform designed to provide an engaging entertainment browsing experience.
+
+**Key Features**
+
+- Movie and TV-series discovery.
+- Firebase authentication.
+- Interactive movie interface.
+- Entertainment content presentation.
+- Responsive design.
+- Organized content browsing.
+
+**Technologies:** React.js, JavaScript, Firebase, CSS.
+
+**Architecture:** React Frontend → Firebase Authentication → Movie Data → Dynamic UI.
+
+---
+
+## 6. 🌦️ MAUSAM
+
+\<div align="center">
+
+&#x20; \<a href="[https://janhavisonar552-dot.github.io/MAUSAM/](https://janhavisonar552-dot.github.io/MAUSAM/)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">
+&#x20; \</a>
+
+\</div>
+
+A weather-focused web application designed to present weather information through a clean and accessible interface.
+
+**Key Features**
+
+- Weather information display.
+- Simple and intuitive interface.
+- Organized weather presentation.
+- Responsive design.
+- Easy navigation.
+
+**Technologies:** HTML5, CSS3, JavaScript.
+
+**Architecture:** User Input → Weather Data Retrieval → JavaScript Processing → Weather Display.
+
+---
+
+## 7. 💼 InternshipOS
+
+\<div align="center">
+
+&#x20; \<a href="[https://janhavisonar552-dot.github.io/InternshipOS/](https://janhavisonar552-dot.github.io/InternshipOS/)">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">
+&#x20; \</a>
+
+\</div>
+
+A student-focused productivity platform designed to organize internship preparation, technical learning and career development activities.
+
+**Key Features**
+
+- Internship application tracking.
+- DSA progress tracking.
+- Project organization.
+- Resume preparation.
+- Interview preparation.
+- Study planning dashboard.
+
+**Technologies:** HTML5, CSS3, JavaScript.
+
+**Architecture:** Frontend Interface → JavaScript Logic → Application Data → Dashboard Rendering.
+
+---
+
+## 8. 🛍️ Fresh Folds
+
+\<div align="center">
+
+&#x20; \<a href="YOUR_FRESH_FOLDS_LIVE_LINK">
+&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="View Live Project">
+&#x20; \</a>
+
+\</div>
+
+A modern web project designed around a clean shopping experience and an organized product-focused interface.
+
+**Key Features**
+
+- Product-focused presentation.
+- Clean and modern interface.
+- Organized content sections.
+- Interactive elements.
+- Responsive layout.
+- User-friendly navigation.
+
+**Technologies:** Update according to your implementation.
+
+**Architecture:** Frontend Interface → Product Presentation → User Interaction.
+
+---
+
 
 ## What I'm Exploring Next
 
