@@ -86,17 +86,8 @@ A collection of projects I've developed while exploring frontend development, fu
 
 ## 1. 🌐 Personal Developer Portfolio
 
-\<div align="center">
+\
 
-&#x20; \<a href="YOUR_PORTFOLIO_GITHUB_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore GitHub Project">
-&#x20; \</a>
-&#x20; \&nbsp;
-&#x20; \<a href="YOUR_PORTFOLIO_LIVE_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="View Live Project">
-&#x20; \</a>
-
-\</div>
 
 A personal developer portfolio designed to showcase my technical skills, projects, achievements and journey as a Computer Science Engineering student.
 
@@ -109,7 +100,7 @@ A personal developer portfolio designed to showcase my technical skills, project
 - Interactive sections and smooth navigation.
 - Contact and social media integration.
 
-**Technologies:** HTML5, CSS3, JavaScript, React (update according to your implementation).
+**Technologies:** HTML5, CSS3, JavaScript (update according to your implementation).
 
 **Architecture:** User Interface → Frontend Components → Interactive Sections.
 
@@ -117,13 +108,7 @@ A personal developer portfolio designed to showcase my technical skills, project
 
 ## 2. 🎬 Movie Mind
 
-\<div align="center">
 
-&#x20; \<a href="YOUR_MOVIE_MIND_LIVE_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="View Live Project">
-&#x20; \</a>
-
-\</div>
 
 A movie-focused web experience designed to make discovering and exploring entertainment more engaging through an interactive interface.
 
@@ -136,7 +121,7 @@ A movie-focused web experience designed to make discovering and exploring entert
 - Responsive layouts.
 - User-friendly navigation.
 
-**Technologies:** HTML5, CSS3, JavaScript (update according to your implementation).
+**Technologies:** HTML5, CSS3, JavaScript&#x20;
 
 **Architecture:** Frontend Interface → Movie Data → Dynamic Content Rendering.
 
@@ -144,26 +129,20 @@ A movie-focused web experience designed to make discovering and exploring entert
 
 ## 3. 🚀 Startup Finder
 
-\<div align="center">
 
-&#x20; \<a href="YOUR_STARTUP_FINDER_LIVE_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">
-&#x20; \</a>
 
-\</div>
-
-A startup discovery platform designed to help users explore startup-related information through an organized and accessible interface.
+A startup discovery application designed to help users explore startup-related information through an organized interface.
 
 **Key Features**
 
 - Startup discovery and exploration.
-- Organized startup information.
+- Startup information presentation.
 - Search-oriented interface.
-- Structured data presentation.
+- Structured information display.
 - User-friendly navigation.
 - Simplified information access.
 
-**Technologies:** Python, HTML, CSS, JavaScript (verify against your implementation).
+**Technologies:** Python, HTML, CSS, JavaScript&#x20;
 
 **Architecture:** User Interface → Python Application → Data Processing → Startup Information.
 
@@ -171,13 +150,7 @@ A startup discovery platform designed to help users explore startup-related info
 
 ## 4. 💻 NEXORA
 
-\<div align="center">
 
-&#x20; \<a href="[https://janhavisonar552-dot.github.io/NEXORA/](https://janhavisonar552-dot.github.io/NEXORA/)">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">
-&#x20; \</a>
-
-\</div>
 
 A modern React-based web application focused on creating an interactive digital experience with reusable components and responsive layouts.
 
@@ -198,11 +171,7 @@ A modern React-based web application focused on creating an interactive digital 
 
 ## 5. 🎥 CineVault
 
-\<div align="center">
 
-&#x20; \<a href="[https://cinevault-21c15.web.app/](https://cinevault-21c15.web.app/)">     \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=firebase&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=firebase\&logoColor=white)" alt="View Live Project">   \</a>
-
-\</div>
 
 A movie and TV-series discovery platform designed to provide an engaging entertainment browsing experience.
 
@@ -223,11 +192,7 @@ A movie and TV-series discovery platform designed to provide an engaging enterta
 
 ## 6. 🌦️ MAUSAM
 
-\<div align="center">
 
-&#x20; \<a href="[https://janhavisonar552-dot.github.io/MAUSAM/](https://janhavisonar552-dot.github.io/MAUSAM/)">     \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">   \</a>
-
-\</div>
 
 A weather-focused web application designed to present weather information through a clean and accessible interface.
 
@@ -247,11 +212,7 @@ A weather-focused web application designed to present weather information throug
 
 ## 7. 💼 InternshipOS
 
-\<div align="center">
 
-&#x20; \<a href="[https://janhavisonar552-dot.github.io/InternshipOS/](https://janhavisonar552-dot.github.io/InternshipOS/)">     \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=github\&logoColor=white)" alt="View Live Project">   \</a>
-
-\</div>
 
 A student-focused productivity platform designed to organize internship preparation, technical learning and career development activities.
 
@@ -272,13 +233,7 @@ A student-focused productivity platform designed to organize internship preparat
 
 ## 8. 🛍️ Fresh Folds
 
-\<div align="center">
 
-&#x20; \<a href="YOUR_FRESH_FOLDS_LIVE_LINK">
-&#x20;   \<img src="[https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-67AFC5?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="View Live Project">
-&#x20; \</a>
-
-\</div>
 
 A modern web project designed around a clean shopping experience and an organized product-focused interface.
 
@@ -296,10 +251,6 @@ A modern web project designed around a clean shopping experience and an organize
 **Architecture:** Frontend Interface → Product Presentation → User Interaction.
 
 ---
-
-
-
-
 
 ## What I'm Exploring Next
 
