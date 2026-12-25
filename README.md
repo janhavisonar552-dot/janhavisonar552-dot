@@ -1,14 +1,12 @@
 <div align="center">
-  <img src="./assets/profile-banner.gif" width="100%" alt="Profile Banner">
-</div>
-
-<div align="center">
   <img
     src="https://raw.githubusercontent.com/janhavisonar552-dot/janhavisonar552-dot/main/assets/profile-banner.gif"
     width="100%"
-    alt="My GitHub Profile Banner"
+    alt="Janhavi's Coding Banner"
   >
 </div>
+
+<br>
 
 <br>
 
