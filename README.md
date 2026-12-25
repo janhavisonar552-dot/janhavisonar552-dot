@@ -336,7 +336,7 @@ My current learning priorities:
 
 <div align="center">
 
-<a href="[https://github.com/janhavisonar552-dot](https://github.com/janhavisonar552-dot?tab=repositories)">
+<a href="https://github.com/janhavisonar552-dot?tab=repositories">
 <img src="https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&logo=github">
 </a>
 
