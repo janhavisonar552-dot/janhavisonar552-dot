@@ -123,7 +123,7 @@ A personal developer portfolio showcasing my technical skills, projects, develop
 
 </div>
 
-A movie discovery platform designed to create an engaging entertainment experience through interactive movie exploration and a modern interface.
+A movie discovery platform designed to help users explore, search, and discover movies effortlessly. It provides an engaging interface where users can browse movies, view essential movie details, and find something interesting to watch. Built with a focus on user experience and responsive design, Movie Mind makes exploring the world of movies simple, interactive, and enjoyable.
 
 **Key Features**
 - Movie discovery and browsing.
