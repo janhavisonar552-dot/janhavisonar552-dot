@@ -133,7 +133,7 @@ A movie discovery platform designed to help users explore, search, and discover 
 - Responsive layouts.
 - User-friendly navigation.
 
-**Technologies:** HTML5, CSS3, JavaScript (adjust according to the actual implementation).
+**Technologies:** HTML5, CSS3, JavaScript 
 
 **Architecture:** Frontend Interface → Movie Data → Dynamic Content Rendering.
 
@@ -175,7 +175,8 @@ A startup discovery application designed to simplify the process of exploring st
 
 </div>
 
-A modern React-based web application focused on creating an interactive digital experience with reusable components and responsive layouts.
+NEXORA is a modern and responsive web application designed with a clean interface, smooth navigation, and user-friendly experience. Built using modern web technologies, it combines attractive design with functional features to deliver an engaging and seamless browsing experience across different devices.
+
 
 **Key Features**
 - Component-based architecture.
@@ -288,7 +289,7 @@ A modern web project designed around a clean shopping experience and an organize
 - Responsive layout.
 - User-friendly navigation.
 
-**Technologies:** Update according to your implementation.
+**Technologies:** 
 
 **Architecture:** Frontend Interface → Product Presentation → User Interaction.
 
