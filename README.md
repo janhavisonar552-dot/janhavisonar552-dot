@@ -424,25 +424,41 @@ My current learning priorities:
 </div>
 
 ---
+---
 
-## Find Me Around the Web
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+  I'm always open to discussing new projects, opportunities,
+  collaborations and ideas.
+</p>
 
 <div align="center">
 
-<a href="https://github.com/janhavisonar552-dot?tab=repositories">
-<img src="https://img.shields.io/badge/GitHub-My%20Repositories-181717?style=for-the-badge&logo=github">
+<a href="https://github.com/janhavisonar552-dot" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:janhavisonar552@gmail.com">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<br><br>
-
-### Thanks for stopping by!
-
-**Currently coding, constantly learning, and building what's next.** 💻
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:67AFC5,50:BAE6FD,100:E0F2FE&height=110&section=footer" width="100%">
+<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
 </div>
+
+---
+
+<h3 align="center">💜 Thanks for Visiting My Profile!</h3>
+
+<p align="center">
+<i>Building, Learning and Growing One Project at a Time.</i>
+</p>
+
+---
