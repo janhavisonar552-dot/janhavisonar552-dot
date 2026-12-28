@@ -365,7 +365,7 @@ A modern laundry service website featuring service information, a clean interfac
 <div align="center">
 
 <img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true"
+src="https://github-stats-extended.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true"
 alt="GitHub Stats"/>
 
 <img height="180em"
