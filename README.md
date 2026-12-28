@@ -364,9 +364,13 @@ A modern laundry service website featuring service information, a clean interfac
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="180em"
+src="https://github-readme-stats.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true"
+alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janhavisonar552-dot&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="180em"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=janhavisonar552-dot&layout=compact&theme=tokyonight&hide_border=true"
+alt="Top Languages"/>
 
 </div>
 
@@ -376,7 +380,8 @@ A modern laundry service website featuring service information, a clean interfac
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=janhavisonar552-dot&theme=tokyo-night&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=janhavisonar552-dot&theme=tokyo-night&hide_border=true&area=true"
+width="100%" alt="Contribution Graph"/>
 
 </div>
 
