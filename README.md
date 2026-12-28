@@ -302,6 +302,61 @@ A modern laundry service website featuring service information, a clean interfac
 </table>
 
 ---
+
+## 🏆 Achievements & Certifications
+---
+
+---
+
+<h2 align="center">🏆 Certifications & Achievements</h2>
+
+<table width="100%">
+<tr>
+<td width="50%" align="center">
+
+<h3>📜 MERN Stack Development</h3>
+
+<strong>Infosys Springboard</strong>
+
+<p>Completed learning and training in full-stack web development.</p>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>💻 Web Development</h3>
+
+<strong>Tutedude</strong>
+
+<p>Practical learning focused on web development technologies and implementation.</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<h3>🥈 BXE Poster Making Competition</h3>
+
+<strong>Second Prize – AISSMS</strong>
+
+<p>Recognized for presenting an AI-powered National Employment Command Center concept.</p>
+
+</td>
+
+<td width="50%" align="center">
+
+<h3>🚀 Project Development</h3>
+
+<strong>Personal Projects</strong>
+
+<p>Developed multiple projects involving frontend development, automation and interactive web applications.</p>
+
+</td>
+</tr>
+</table>
+
+---
 ## What I'm Exploring Next
 
 My current learning priorities:
