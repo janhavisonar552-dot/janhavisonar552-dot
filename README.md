@@ -78,220 +78,228 @@ I believe the best way to learn development is to build something, make mistakes
 
 ---
 
-## 🚀 Things I've Built
-
-A collection of projects I've developed while exploring frontend development, full-stack applications, creative interfaces and practical problem-solving.
-
 ---
 
-## 1. 🌐 Personal Developer Portfolio
+<h2 align="center">🚀 Featured Projects</h2>
 
-<div align="center">
+<p align="center">
+  A collection of projects built through creativity, experimentation,
+  and continuous learning.
+</p>
 
-<a href="https://github.com/janhavisonar552-dot">
-<img src="https://img.shields.io/badge/EXPLORE%20GITHUB%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Project">
-</a>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🌐 Personal Portfolio</h3>
+
 <a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+<img src="./portfolio.webp" width="100%" alt="Personal Portfolio">
 </a>
 
-</div>
+<p align="center">
+A personal developer portfolio showcasing my skills, projects and development journey.
+</p>
 
-A personal developer portfolio showcasing my technical skills, projects, development journey and live applications.
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript">
+</p>
 
-**Key Features**
-- Personal developer profile and introduction.
-- Project showcase with live demonstrations.
-- Responsive user interface.
-- Interactive sections and animations.
-- Technology and skills presentation.
-- Contact and social media integration.
-
-**Technologies:** Next.js, React.js, TypeScript, Tailwind CSS.
-
-**Architecture:** Next.js → React Components → Interactive UI → Responsive Layout.
-
----
-
-## 2. 🎬 Movie Mind
-
-<div align="center">
-
-<a href="https://movie-mind-lovat.vercel.app/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="View Live Project">
+<p align="center">
+<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/">
+<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
 </a>
+</p>
 
-</div>
+</td>
 
-A movie discovery platform designed to help users explore, search, and discover movies effortlessly. It provides an engaging interface where users can browse movies, view essential movie details, and find something interesting to watch. Built with a focus on user experience and responsive design, Movie Mind makes exploring the world of movies simple, interactive, and enjoyable.
+<td width="50%" valign="top">
 
-**Key Features**
-- Movie discovery and browsing.
-- Movie information presentation.
-- Interactive user interface.
-- Organized entertainment content.
-- Responsive layouts.
-- User-friendly navigation.
-
-**Technologies:** HTML5, CSS3, JavaScript 
-
-**Architecture:** Frontend Interface → Movie Data → Dynamic Content Rendering.
-
----
-
-## 3. 🚀 Startup Finder
-
-<div align="center">
-
-<a href="YOUR_STARTUP_FINDER_LIVE_LINK">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
-</a>
-
-</div>
-
-A startup discovery application designed to simplify the process of exploring startup-related information through an organized platform.
-
-**Key Features**
-- Startup discovery and exploration.
-- Startup information presentation.
-- Search-oriented interface.
-- Structured information display.
-- User-friendly navigation.
-- Automated information processing.
-
-**Technologies:** Python, HTML, CSS, JavaScript (verify against the implementation).
-
-**Architecture:** User Interface → Python Application → Data Processing → Startup Information.
-
----
-
-## 4. 💻 NEXORA
-
-<div align="center">
-
-<a href="https://janhavisonar552-dot.github.io/NEXORA/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
-</a>
-
-</div>
-
-NEXORA is a modern and responsive web application designed with a clean interface, smooth navigation, and user-friendly experience. Built using modern web technologies, it combines attractive design with functional features to deliver an engaging and seamless browsing experience across different devices.
-
-
-**Key Features**
-- Component-based architecture.
-- Responsive user interface.
-- Interactive sections.
-- Reusable React components.
-- Modern frontend structure.
-- Smooth user experience.
-
-**Technologies:** React.js, JavaScript, Vite, CSS.
-
-**Architecture:** React Components → Application Logic → UI Rendering.
-
----
-
-## 5. 🎥 CineVault
-
-<div align="center">
+<h3 align="center">🎬 CineVault</h3>
 
 <a href="https://cinevault-21c15.web.app/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=firebase&logoColor=white" alt="View Live Project">
+<img src="./cinevault.webp" width="100%" alt="CineVault">
 </a>
 
-</div>
+<p align="center">
+A movie and TV-series discovery platform with an interactive browsing experience and Firebase authentication.
+</p>
 
-A movie and TV-series discovery platform designed to provide an engaging entertainment browsing experience.
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase">
+</p>
 
-**Key Features**
-- Movie and TV-series discovery.
-- Firebase authentication.
-- Interactive movie interface.
-- Entertainment content presentation.
-- Responsive design.
-- Organized content browsing.
+<p align="center">
+<a href="https://cinevault-21c15.web.app/">
+<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
+</a>
+</p>
 
-**Technologies:** React.js, JavaScript, Firebase, CSS.
+</td>
+</tr>
 
-**Architecture:** React Frontend → Firebase Authentication → Movie Data → Dynamic UI.
+<tr>
+<td width="50%" valign="top">
 
----
+<h3 align="center">🚀 Startup Finder</h3>
 
-## 6. 🌦️ MAUSAM
+<img src="./startup-finder.webp" width="100%" alt="Startup Finder">
 
-<div align="center">
+<p align="center">
+A startup discovery application that automates startup exploration, website checking and email discovery.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
+</p>
+
+<p align="center">
+<a href="https://github.com/janhavisonar552-dot/Startup-Finder">
+<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github">
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">💻 NEXORA</h3>
+
+<a href="https://janhavisonar552-dot.github.io/NEXORA/">
+<img src="./nexora.webp" width="100%" alt="NEXORA">
+</a>
+
+<p align="center">
+A modern task-management application designed to simplify workflows and organize projects.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
+</p>
+
+<p align="center">
+<a href="https://janhavisonar552-dot.github.io/NEXORA/">
+<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🎥 Movie Mind</h3>
+
+<a href="https://movie-mind-lovat.vercel.app/">
+<img src="./movie-mind.webp" width="100%" alt="Movie Mind">
+</a>
+
+<p align="center">
+An AI-powered movie discovery platform that helps users find films using remembered scenes, characters or descriptions.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
+</p>
+
+<p align="center">
+<a href="https://movie-mind-lovat.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🌦️ MAUSAM</h3>
 
 <a href="https://janhavisonar552-dot.github.io/MAUSAM/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+<img src="./mausam.webp" width="100%" alt="MAUSAM">
 </a>
 
-</div>
+<p align="center">
+A weather intelligence platform presenting personalized weather information, forecasts and alerts.
+</p>
 
-A weather-focused web application designed to present weather information through a clean and accessible interface.
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
+</p>
 
-**Key Features**
-- Weather information display.
-- Simple and intuitive interface.
-- Organized weather presentation.
-- Responsive design.
-- Easy navigation.
+<p align="center">
+<a href="https://janhavisonar552-dot.github.io/MAUSAM/">
+<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
+</a>
+</p>
 
-**Technologies:** HTML5, CSS3, JavaScript.
+</td>
+</tr>
 
-**Architecture:** User Input → Weather Data Retrieval → JavaScript Processing → Weather Display.
+<tr>
+<td width="50%" valign="top">
 
----
-
-## 7. 💼 InternshipOS
-
-<div align="center">
+<h3 align="center">💼 InternshipOS</h3>
 
 <a href="https://janhavisonar552-dot.github.io/InternshipOS/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+<img src="./internshipos.webp" width="100%" alt="InternshipOS">
 </a>
 
-</div>
+<p align="center">
+A student productivity dashboard for managing internship applications, DSA preparation, projects and interview practice.
+</p>
 
-A student-focused productivity platform designed to organize internship preparation, technical learning and career development activities.
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
+</p>
 
-**Key Features**
-- Internship application tracking.
-- DSA progress tracking.
-- Project organization.
-- Resume preparation.
-- Interview preparation.
-- Study planning dashboard.
+<p align="center">
+<a href="https://janhavisonar552-dot.github.io/InternshipOS/">
+<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
+</a>
+</p>
 
-**Technologies:** HTML5, CSS3, JavaScript.
+</td>
 
-**Architecture:** Frontend Interface → JavaScript Logic → Application Data → Dashboard Rendering.
+<td width="50%" valign="top">
 
----
-
-## 8. 🛍️ Fresh Folds
-
-<div align="center">
+<h3 align="center">🛍️ Fresh Folds</h3>
 
 <a href="https://janhavisonar552-dot.github.io/Fresh-Folds/">
-<img src="https://img.shields.io/badge/VIEW%20LIVE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Live Project">
+<img src="./fresh-folds.webp" width="100%" alt="Fresh Folds">
 </a>
 
-</div>
+<p align="center">
+A modern laundry service website featuring service information, a clean interface and convenient booking presentation.
+</p>
 
-A modern web project designed around a clean shopping experience and an organized product-focused interface.
+<p align="center">
+<img src="https://img.shields.io/badge/Web_Development-256D85?style=flat-square">
+</p>
 
-**Key Features**
-- Product-focused presentation.
-- Clean and modern interface.
-- Organized content sections.
-- Interactive elements.
-- Responsive layout.
-- User-friendly navigation.
+<p align="center">
+<a href="https://janhavisonar552-dot.github.io/Fresh-Folds/">
+<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
+</a>
+</p>
 
-**Technologies:** 
-
-**Architecture:** Frontend Interface → Product Presentation → User Interaction.
+</td>
+</tr>
+</table>
 
 ---
 ## What I'm Exploring Next
