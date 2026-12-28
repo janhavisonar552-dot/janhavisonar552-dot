@@ -357,6 +357,30 @@ A modern laundry service website featuring service information, a clean interfac
 </table>
 
 ---
+
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janhavisonar552-dot&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<h2 align="center">🔥 Contribution Activity</h2>
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=janhavisonar552-dot&theme=tokyo-night&hide_border=true" />
+
+</div>
+
+---
 ## What I'm Exploring Next
 
 My current learning priorities:
