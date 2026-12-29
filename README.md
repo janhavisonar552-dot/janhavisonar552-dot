@@ -16,24 +16,11 @@
 
 # Hey there! I'm Janhavi 👋
 
-### Computer Science Engineering Student | Frontend Developer
+<div align="center">
 
-I enjoy turning ideas into interactive websites and learning how things work behind the screen.
-
-<br>
-
-<a href="https://github.com/janhavisonar552-dot">
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
-</a>
-<a href="https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=janhavisonar552-dot&style=flat-square&color=67AFC5&label=PROFILE+VISITS">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=67AFC5&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Frontend+Developer;MERN+Stack+Developer;Building+Interactive+Web+Experiences;Exploring+Java+%26+DSA" />
 
 </div>
-
----
 
 ## A Little About Me
 
