@@ -392,15 +392,41 @@ src="https://github-stats-extended.vercel.app/api?username=janhavisonar552-dot&s
 alt="GitHub Stats"/>
 
 </div>
+<br><br>
 
 ---
 
-<h2 align="center">🔥 Contribution Activity</h2>
+<h2 align="center">🔥 The Journey in Commits</h2>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=janhavisonar552-dot&theme=tokyo-night&hide_border=true&area=true"
-width="100%" alt="Contribution Graph"/>
+<img src="https://streak-stats.demolab.com?user=janhavisonar552-dot&theme=tokyonight&hide_border=true&background=00000000&ring=FF9F68&fire=FF6B6B&currStreakLabel=C084FC&sideLabels=67AFC5&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" width="80%" alt="GitHub Contribution Streak"/>
+
+<br>
+
+<h3>One Commit at a Time. One Step Closer to Better.</h3>
+
+<p>
+  <i>Learning • Building • Debugging • Growing</i>
+</p>
+
+</div>
+
+---
+
+---
+
+---
+
+<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/janhavisonar552-dot/janhavisonar552-dot/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
+
+<br>
+
+<i>Every little contribution adds up to something bigger.</i>
 
 </div>
 
@@ -426,8 +452,6 @@ My current learning priorities:
 
 <br><br>
 
-<img src="https://streak-stats.demolab.com?user=janhavisonar552-dot&theme=default&hide_border=true&background=FFFFFF&ring=67AFC5&fire=4FA3A5&currStreakLabel=256D85" width="70%" alt="GitHub Streak">
-
 </div>
 
 ### Contribution Journey
@@ -444,8 +468,9 @@ My current learning priorities:
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-  I'm always open to discussing new projects, opportunities,
-  collaborations and ideas.
+  <b>Let's connect, collaborate and create something meaningful!</b>
+  <br><br>
+  I'm open to learning opportunities, internships, collaborations and interesting development projects.
 </p>
 
 <div align="center">
@@ -470,10 +495,16 @@ My current learning priorities:
 
 ---
 
-<h3 align="center">💜 Thanks for Visiting My Profile!</h3>
+<div align="center">
 
-<p align="center">
-<i>Building, Learning and Growing One Project at a Time.</i>
-</p>
+<h2>💜 Thanks for Exploring My GitHub!</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=67AFC5&center=true&vCenter=true&width=500&lines=Code.+Create.+Innovate.;Turning+Ideas+Into+Reality.;Always+Building+Something+New." alt="Footer Animation"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Made_with-Curiosity_&_Code-256D85?style=for-the-badge"/>
+
+</div>
 
 ---
