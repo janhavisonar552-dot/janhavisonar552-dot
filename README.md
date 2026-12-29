@@ -22,11 +22,29 @@
 
 # Hey there! I'm Janhavi 👋
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF61D8&center=true&vCenter=true&width=600&lines=Frontend+Developer;MERN+Stack+Developer;CSE+Student;Building+Creative+Web+Projects" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=67AFC5&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Frontend+Developer;MERN+Stack+Developer;Building+Interactive+Web+Experiences;Exploring+Java+%26+DSA" />
+<!-- Profile Visitors Counter -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=janhavisonar552-dot&label=PROFILE+VIEWS&color=ff61d8&style=for-the-badge" />
+</p>
 
-</div>
+<!-- Developer Badges -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend%20Developer-FF61D8?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/MERN%20Stack-9D4EDD?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSE%20Student-00C9A7?style=for-the-badge&logo=google-scholar&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
+</p>
 
 ## A Little About Me
 
@@ -373,6 +391,11 @@ A modern laundry service website featuring service information, a clean interfac
 
 </div>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Smart_India_Hackathon-3rd_Prize-FFD700?style=for-the-badge&logo=trophy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Poster_Making-2nd_Prize-FF61D8?style=for-the-badge&logo=award&logoColor=white" />
+</p>
+
 ---
 
 <h3>🚀 Project Development</h3>
@@ -389,19 +412,17 @@ A modern laundry service website featuring service information, a clean interfac
 
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
+## 📊 My GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=janhavisonar552-dot&theme=radical" width="100%" />
+</p>
 
-<img height="180em"
-src="https://github-stats-extended.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true"
-alt="GitHub Stats"/>
-
-</div>
-<br><br>
-
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=janhavisonar552-dot&theme=radical" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=janhavisonar552-dot&theme=radical" height="180" />
+</p>
 ---
-
 <h2 align="center">🔥 The Journey in Commits</h2>
 
 <div align="center">
