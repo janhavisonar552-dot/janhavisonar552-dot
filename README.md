@@ -65,6 +65,34 @@ I believe the best way to learn development is to build something, make mistakes
 
 ---
 
+<h2 align="center">✨ Profile Highlights</h2>
+
+<div align="center">
+
+<table width="100%">
+<tr>
+<td align="center">
+<h2>8+</h2>
+<strong>Projects</strong>
+</td>
+
+<td align="center">
+<h2>5+</h2>
+<strong>Certifications</strong>
+</td>
+
+<td align="center">
+<h2>2+</h2>
+<strong>Achievements</strong>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+---
+
 ---
 
 <h2 align="center">🚀 Featured Projects</h2>
