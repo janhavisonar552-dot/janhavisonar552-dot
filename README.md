@@ -355,10 +355,6 @@ A modern laundry service website featuring service information, a clean interfac
 src="https://github-stats-extended.vercel.app/api?username=janhavisonar552-dot&show_icons=true&theme=tokyonight&hide_border=true"
 alt="GitHub Stats"/>
 
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=janhavisonar552-dot&layout=compact&theme=tokyonight&hide_border=true"
-alt="Top Languages"/>
-
 </div>
 
 ---
@@ -391,10 +387,6 @@ My current learning priorities:
 ## My GitHub Activity
 
 <div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=janhavisonar552-dot&show_icons=true&hide_border=true&bg_color=ffffff&title_color=256D85&icon_color=4FA3A5&text_color=334155" height="180" alt="GitHub Statistics">
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=janhavisonar552-dot&layout=compact&hide_border=true&bg_color=ffffff&title_color=256D85&text_color=334155" height="180" alt="Most Used Languages">
 
 <br><br>
 
