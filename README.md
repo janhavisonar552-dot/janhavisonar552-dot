@@ -446,25 +446,6 @@ My current learning priorities:
 
 ---
 
-## My GitHub Activity
-
-<div align="center">
-
-<br><br>
-
-</div>
-
-### Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/janhavisonar552-dot/janhavisonar552-dot/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Animation">
-
-</div>
-
----
----
-
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
