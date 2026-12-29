@@ -323,43 +323,51 @@ A modern laundry service website featuring service information, a clean interfac
 
 ---
 
-<h2 align="center">🏆 Certifications & Achievements</h2>
+<h2 align="center">📜 Certifications</h2>
+
+<div align="center">
 
 <table width="100%">
 <tr>
-<td width="50%" align="center">
-
-<h3>📜 MERN Stack Development</h3>
-
+<td align="center">
+<h3>💻 MERN Stack Development</h3>
 <strong>Infosys Springboard</strong>
-
-<p>Completed learning and training in full-stack web development.</p>
-
 </td>
 
-<td width="50%" align="center">
-
-<h3>💻 Web Development</h3>
-
+<td align="center">
+<h3>🌐 Web Development</h3>
 <strong>Tutedude</strong>
-
-<p>Practical learning focused on web development technologies and implementation.</p>
-
 </td>
 </tr>
+</table>
 
+</div>
+
+---
+
+<h2 align="center">🏆 Achievements</h2>
+
+<div align="center">
+
+<table width="100%">
 <tr>
-<td width="50%" align="center">
-
+<td align="center">
 <h3>🥈 BXE Poster Making Competition</h3>
-
 <strong>Second Prize – AISSMS</strong>
-
 <p>Recognized for presenting an AI-powered National Employment Command Center concept.</p>
-
 </td>
 
-<td width="50%" align="center">
+<td align="center">
+<h3>🥉 Smart India Hackathon</h3>
+<strong>Third Prize – Internal College Competition</strong>
+<p>Developed Smart Care, a baby vaccination reminder website.</p>
+</td>
+</tr>
+</table>
+
+</div>
+
+---
 
 <h3>🚀 Project Development</h3>
 
