@@ -398,20 +398,6 @@ A modern laundry service website featuring service information, a clean interfac
 
 ---
 
-<h3>🚀 Project Development</h3>
-
-<strong>Personal Projects</strong>
-
-<p>Developed multiple projects involving frontend development, automation and interactive web applications.</p>
-
-</td>
-</tr>
-</table>
-
----
-
----
-
 ## 📊 My GitHub Activity
 
 <p align="center">
