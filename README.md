@@ -409,14 +409,11 @@ A modern laundry service website featuring service information, a clean interfac
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=janhavisonar552-dot&theme=radical" height="180" />
 </p>
 
-
-## ✨ Every Commit Counts
+## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=janhavisonar552-dot&theme=gruvbox&hide_border=true&border_radius=15" width="75%" />
+  <img src="https://streak-stats.demolab.com?user=janhavisonar552-dot&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
 </p>
-
-<br>
 
 <h3>One Commit at a Time. One Step Closer to Better.</h3>
 
