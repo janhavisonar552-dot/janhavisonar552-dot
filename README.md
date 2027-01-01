@@ -1,503 +1,201 @@
-## ⚡ My Coding Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=janhavisonar552-dot&theme=radical" width="100%" />
-</p>
-
-<div align="center">
-  <img
-    src="https://i.pinimg.com/originals/61/8f/08/618f083c61a7460ce0a6064319af41bd.gif"
-    width="100%"
-    alt="Janhavi's Animated Coding Banner"
-  >
-</div>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-# Hey there! I'm Janhavi 👋
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF61D8&center=true&vCenter=true&width=600&lines=Frontend+Developer;MERN+Stack+Developer;CSE+Student;Building+Creative+Web+Projects" />
-</p>
-
-<!-- Profile Visitors Counter -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=janhavisonar552-dot&label=PROFILE+VIEWS&color=ff61d8&style=for-the-badge" />
-</p>
-
-<!-- Developer Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Frontend%20Developer-FF61D8?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/MERN%20Stack-9D4EDD?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSE%20Student-00C9A7?style=for-the-badge&logo=google-scholar&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="100%" />
-</p>
-
-## A Little About Me
-
-I'm currently pursuing Computer Science Engineering and spending my time exploring web development, building projects and improving my programming skills.
-
-A few things about my journey:
-
-- 🌐 Started with HTML and CSS, and now working with JavaScript.
-- ⚛️ Exploring React and component-based development.
-- 🧩 Enjoy creating websites with practical use cases.
-- 🔥 Learning how frontend and backend technologies work together.
-- ☕ Starting Java and DSA as part of my programming journey.
-- 🎯 Working towards becoming a skilled full-stack developer.
-
-I believe the best way to learn development is to build something, make mistakes, debug it and try again.
-
----
-
-## My Tech Stack
+<!--
+  GitHub Profile README
+  Repository: janhavisonar552-dot/janhavisonar552-dot
+-->
 
 <div align="center">
 
-### Languages I Work With
+# Janhavi Sonar
 
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+### Computer Science & Engineering Student | Frontend & Full-Stack Developer
 
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind" />
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" />
-
-### Tools I Use
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,netlify" />
-
-</div>
-
-**Currently exploring:** Java, Data Structures & Algorithms, Spring Boot and advanced React.
-
----
-
-<h2 align="center">✨ Profile Highlights</h2>
-
-<div align="center">
-
-<table width="100%">
-<tr>
-<td align="center">
-<h2>8+</h2>
-<strong>Projects</strong>
-</td>
-
-<td align="center">
-<h2>5+</h2>
-<strong>Certifications</strong>
-</td>
-
-<td align="center">
-<h2>2+</h2>
-<strong>Achievements</strong>
-</td>
-</tr>
-</table>
-
-</div>
-
----
----
-
----
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<p align="center">
-  A collection of projects built through creativity, experimentation,
-  and continuous learning.
-</p>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🌐 Personal Portfolio</h3>
-
-<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/">
-<img src="./portfolio.webp" width="100%" alt="Personal Portfolio">
-</a>
-
-<p align="center">
-A personal developer portfolio showcasing my skills, projects and development journey.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript">
-</p>
-
-<p align="center">
-<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/">
-<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🎬 CineVault</h3>
-
-<a href="https://cinevault-21c15.web.app/">
-<img src="./cinevault.webp" width="100%" alt="CineVault">
-</a>
-
-<p align="center">
-A movie and TV-series discovery platform with an interactive browsing experience and Firebase authentication.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase">
-</p>
-
-<p align="center">
-<a href="https://cinevault-21c15.web.app/">
-<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🚀 Startup Finder</h3>
-
-<img src="./startup-finder.webp" width="100%" alt="Startup Finder">
-
-<p align="center">
-A startup discovery application that automates startup exploration, website checking and email discovery.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python">
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
-</p>
-
-<p align="center">
-<a href="https://github.com/janhavisonar552-dot/Startup-Finder">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github">
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">💻 NEXORA</h3>
-
-<a href="https://janhavisonar552-dot.github.io/NEXORA/">
-<img src="./nexora.webp" width="100%" alt="NEXORA">
-</a>
-
-<p align="center">
-A modern task-management application designed to simplify workflows and organize projects.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
-</p>
-
-<p align="center">
-<a href="https://janhavisonar552-dot.github.io/NEXORA/">
-<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🎥 Movie Mind</h3>
-
-<a href="https://movie-mind-lovat.vercel.app/">
-<img src="./movie-mind.webp" width="100%" alt="Movie Mind">
-</a>
-
-<p align="center">
-A full-stack movie discovery platform that helps users identify films from remembered plot details, with movie search, watchlists and viewing history.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-</p>
-
-<p align="center">
-<a href="https://movie-mind-lovat.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🌦️ MAUSAM</h3>
-
-<a href="https://janhavisonar552-dot.github.io/MAUSAM/">
-<img src="./mausam.webp" width="100%" alt="MAUSAM">
-</a>
-
-<p align="center">
-A weather intelligence platform presenting personalized weather information, forecasts and alerts.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
-</p>
-
-<p align="center">
-<a href="https://janhavisonar552-dot.github.io/MAUSAM/">
-<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">💼 InternshipOS</h3>
-
-<a href="https://janhavisonar552-dot.github.io/InternshipOS/">
-<img src="./internshipos.webp" width="100%" alt="InternshipOS">
-</a>
-
-<p align="center">
-A student productivity dashboard for managing internship applications, DSA preparation, projects and interview practice.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
-</p>
-
-<p align="center">
-<a href="https://janhavisonar552-dot.github.io/InternshipOS/">
-<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🛍️ Fresh Folds</h3>
-
-<a href="https://janhavisonar552-dot.github.io/Fresh-Folds/">
-<img src="./fresh-folds.webp" width="100%" alt="Fresh Folds">
-</a>
-
-<p align="center">
-A modern laundry service website featuring service information, a clean interface and convenient booking presentation.
-</p>
-
-<p align="center">
-<img src="https://img.shields.io/badge/Web_Development-256D85?style=flat-square">
-</p>
-
-<p align="center">
-<a href="https://janhavisonar552-dot.github.io/Fresh-Folds/">
-<img src="https://img.shields.io/badge/Live_Demo-256D85?style=for-the-badge">
-</a>
-</p>
-
-</td>
-</tr>
-</table>
-
----
-
-## 🏆 Achievements & Certifications
----
-
----
-
-<h2 align="center">📜 Certifications</h2>
-
-<div align="center">
-
-<table width="100%">
-<tr>
-<td align="center">
-<h3>💻 MERN Stack Development</h3>
-<strong>Infosys Springboard</strong>
-</td>
-
-<td align="center">
-<h3>🌐 Web Development</h3>
-<strong>Tutedude</strong>
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-<h2 align="center">🏆 Achievements</h2>
-
-<div align="center">
-
-<table width="100%">
-<tr>
-<td align="center">
-<h3>🥈 BXE Poster Making Competition</h3>
-<strong>Second Prize – AISSMS</strong>
-<p>Recognized for presenting an AI-powered National Employment Command Center concept.</p>
-</td>
-
-<td align="center">
-<h3>🥉 Smart India Hackathon</h3>
-<strong>Third Prize – Internal College Competition</strong>
-<p>Developed Smart Care, a baby vaccination reminder website.</p>
-</td>
-</tr>
-</table>
-
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Smart_India_Hackathon-3rd_Prize-FFD700?style=for-the-badge&logo=trophy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Poster_Making-2nd_Prize-FF61D8?style=for-the-badge&logo=award&logoColor=white" />
-</p>
-
----
-
-## 📊 My GitHub Activity
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=janhavisonar552-dot&theme=radical" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=janhavisonar552-dot&theme=radical" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=janhavisonar552-dot&theme=radical" height="180" />
-</p>
-
-## 🔥 GitHub Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=janhavisonar552-dot&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
-</p>
-
-<h3>One Commit at a Time. One Step Closer to Better.</h3>
+Building practical web applications, exploring modern technologies, and strengthening problem-solving skills.
 
 <p>
-  <i>Learning • Building • Debugging • Growing</i>
+  <a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/"><strong>Portfolio</strong></a>
+  &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/"><strong>LinkedIn</strong></a>
+  &nbsp;•&nbsp;
+  <a href="mailto:janhavisonar552@gmail.com"><strong>Email</strong></a>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=janhavisonar552-dot&label=Profile%20Views&color=2563eb&style=flat" alt="Profile views" />
 
 </div>
 
 ---
 
----
+## About
+
+I am a **Computer Science and Engineering student** at **Dr. D. Y. Patil Technical Campus, Talegaon Dabhade**, interested in frontend and full-stack web development.
+
+I enjoy turning ideas into useful digital experiences, learning how applications work across the frontend and backend, and improving my code through hands-on projects.
+
+- Developing with **HTML, CSS, and JavaScript**.
+- Building user interfaces with **React** and modern frontend tools.
+- Exploring backend development with **Node.js, Express, and MongoDB**.
+- Strengthening programming fundamentals with **Java and Data Structures & Algorithms**.
+- Interested in internships, collaborative projects, and opportunities to grow as a developer.
 
 ---
 
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+## Technical Skills
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/janhavisonar552-dot/janhavisonar552-dot/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake Animation"/>
+**Languages**
 
-<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,java" alt="HTML, CSS, JavaScript and Java" />
 
-<i>Every little contribution adds up to something bigger.</i>
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=react,vite,bootstrap,tailwind" alt="React, Vite, Bootstrap and Tailwind CSS" />
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase" alt="Node.js, Express, MongoDB, MySQL and Firebase" />
+
+**Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" alt="Git, GitHub, VS Code, Postman and npm" />
 
 </div>
 
 ---
-## What I'm Exploring Next
 
-My current learning priorities:
+## Selected Projects
 
-| Technology | Focus |
+A selection of projects that demonstrate my experience with web interfaces, application development, APIs, and full-stack workflows.
+
+### 1. MovieMind — Movie Discovery Platform
+
+A full-stack movie discovery application that helps users identify films from remembered plot details. Includes movie search, watchlists, and viewing history.
+
+**Technologies:** React, Node.js, Express, MongoDB, TMDB API
+
+[Live Application](https://movie-mind-lovat.vercel.app/) · [Source Code](https://github.com/janhavisonar552-dot/MovieMind)
+
+### 2. ServiceHub — Local Business Service Portal
+
+A local business service portal built with a Node.js and Express backend, MongoDB, and administrator authentication.
+
+**Technologies:** JavaScript, Node.js, Express, MongoDB
+
+[Source Code](https://github.com/janhavisonar552-dot/Local-Business-Service-Portal)
+
+### 3. CineVault — Movie & TV Discovery
+
+A movie and television discovery application with an interactive browsing experience and Firebase authentication.
+
+**Technologies:** React, JavaScript, Firebase
+
+[Live Application](https://cinevault-21c15.web.app/) · [Source Code](https://github.com/janhavisonar552-dot/-CineVault)
+
+### 4. NEXORA — Task Management
+
+A task-management application designed to help users organize tasks and manage their workflow through a modern interface.
+
+**Technologies:** React, Vite, CSS
+
+[Live Application](https://janhavisonar552-dot.github.io/NEXORA/) · [Source Code](https://github.com/janhavisonar552-dot/NEXORA)
+
+### 5. MAUSAM — Weather Application
+
+A web-based weather application that presents weather information through a responsive interface.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Live Application](https://janhavisonar552-dot.github.io/MAUSAM/) · [Source Code](https://github.com/janhavisonar552-dot/MAUSAM)
+
+### 6. Startup Finder — Startup Discovery Automation
+
+A project focused on automating parts of startup discovery and gathering publicly available startup information.
+
+**Technologies:** Playwright automation and web technologies
+
+[Source Code](https://github.com/janhavisonar552-dot/Startup-Finder)
+
+### 7. Fresh Folds — Laundry Service Website
+
+A service-oriented website presenting laundry offerings through a clean and accessible web interface.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Live Application](https://janhavisonar552-dot.github.io/Fresh-Folds/) · [Source Code](https://github.com/janhavisonar552-dot/Fresh-Folds)
+
+### 8. Personal Portfolio
+
+A portfolio website bringing together my developer profile, selected projects, skills, education, achievements, and contact information.
+
+**Technologies:** HTML, CSS, JavaScript
+
+[Visit Portfolio](https://janhavisonar552-dot.github.io/Janhavi-Portfolio/) · [Source Code](https://github.com/janhavisonar552-dot/Janhavi-Portfolio)
+
+---
+
+## Education & Achievements
+
+**Bachelor of Engineering — Computer Science & Engineering**  
+Dr. D. Y. Patil Technical Campus, Talegaon Dabhade  
+Second Year
+
+**Achievements**
+- **Second Prize — AI-Powered NECC Poster Making Competition**, AISSMS.
+- **Third Prize — Smart India Hackathon Internal College Competition**, for the Smart Care baby-vaccination reminder website.
+
+**Certifications**
+- Completed **5+ Infosys Springboard certificates** in technology-related learning areas.
+
+---
+
+## Currently Learning
+
+| Area | Learning Focus |
 |---|---|
-| ☕ Java | Programming fundamentals |
-| 🧩 DSA | Problem-solving with Java |
-| ⚛️ React | Advanced concepts |
-| 🌱 Spring Boot | Backend development |
-| 🗄️ Databases | SQL and database concepts |
-| 🌐 Full Stack | Connecting frontend and backend |
+| Java | Programming fundamentals |
+| Data Structures & Algorithms | Problem-solving with Java |
+| React | Stronger component and application development |
+| Backend Development | Node.js, Express, and API workflows |
+| Databases | SQL and database fundamentals |
 
 ---
 
-<h2 align="center">🤝 Connect With Me</h2>
-
-<p align="center">
-  <b>Let's connect, collaborate and create something meaningful!</b>
-  <br><br>
-  I'm open to learning opportunities, internships, collaborations and interesting development projects.
-</p>
+## GitHub Overview
 
 <div align="center">
 
-<a href="https://github.com/janhavisonar552-dot" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=janhavisonar552-dot&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janhavisonar552-dot&layout=compact&hide_border=true&theme=default" alt="Most used languages" />
 
-<a href="https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<br />
 
+<img width="70%" src="https://streak-stats.demolab.com?user=janhavisonar552-dot&theme=default&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## Let's Connect
+
+I welcome opportunities to learn, collaborate, contribute to projects, and gain practical development experience.
+
+<div align="center">
+
+<a href="https://github.com/janhavisonar552-dot">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/janhavi-nitin-sonar-605134384/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 <a href="mailto:janhavisonar552@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-
-<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://janhavisonar552-dot.github.io/Janhavi-Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
 
 </div>
-
----
 
 <div align="center">
-
-<h2>💜 Thanks for Exploring My GitHub!</h2>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=67AFC5&center=true&vCenter=true&width=500&lines=Code.+Create.+Innovate.;Turning+Ideas+Into+Reality.;Always+Building+Something+New." alt="Footer Animation"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Made_with-Curiosity_&_Code-256D85?style=for-the-badge"/>
-
+  <sub>Learning continuously. Building thoughtfully. Improving with every project.</sub>
 </div>
-
----
