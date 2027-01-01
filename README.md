@@ -243,13 +243,14 @@ A modern task-management application designed to simplify workflows and organize
 </a>
 
 <p align="center">
-An AI-powered movie discovery platform that helps users find films using remembered scenes, characters or descriptions.
+A full-stack movie discovery platform that helps users identify films from remembered plot details, with movie search, watchlists and viewing history.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5">
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript">
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
 </p>
 
 <p align="center">
